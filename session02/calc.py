@@ -14,7 +14,7 @@ elif Operation == "*" or Operation == "multiply":
 
 elif Operation == "/" or Operation == "divide":
     if b == 0:
-         print("Result:", a / b)
+         print("Result:", a/b)
 
 else:
     print("Invalid operation")
